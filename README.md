@@ -1,11 +1,11 @@
 # Hello World
 
-This is my first repositry on GitHub.
+This is my first repository on GitHub.
 
 ## Getting Started
 
-Clone the repo and run the project localy.
+Clone the repo and run the project locally.
 
 ## Contributing
 
-Pull requets are welcome!
+Pull requests are welcome!
